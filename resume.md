@@ -66,14 +66,15 @@ Experience
 
 Open Source
 -----------
-- **Trino:** 17 merged PRs to the [official Helm charts](https://github.com/trinodb/charts/pulls?q=is%3Apr+author%3Asdaberdaku+is%3Amerged) (KEDA worker autoscaling, graceful worker shutdown, NetworkPolicy, JMX exporter, Trino Gateway) and 3 to [Trino](https://github.com/trinodb/trino/pulls?q=is%3Apr+author%3Asdaberdaku+is%3Amerged) (Delta Lake connector, SQL routines).
-- **Apache Airflow:** AWS STS region support for the [HashiCorp Vault provider](https://github.com/apache/airflow/pull/47495); templated `conn_id` and `config_kwargs` in [`@task.pyspark`](https://github.com/apache/airflow/pull/75764).
+- **Trino:** 17 merged PRs to the [official Helm charts](https://github.com/trinodb/charts/pulls?q=is%3Apr+author%3Asdaberdaku+is%3Amerged) (KEDA worker autoscaling, graceful worker shutdown, NetworkPolicy, JMX exporter, Trino Gateway) and 4 to [Trino](https://github.com/trinodb/trino/pulls?q=is%3Apr+author%3Asdaberdaku+is%3Amerged) (Delta Lake, SQL routines, dynamic filters).
+- **Apache Airflow:** AWS STS region support for the [HashiCorp Vault provider](https://github.com/apache/airflow/pull/47495); templated `conn_id` and `config_kwargs` in [`@task.pyspark`](https://github.com/apache/airflow/pull/75764); a liveness-probe grace period for Celery workers in the [Helm chart](https://github.com/apache/airflow/pull/76749).
 - **Own projects:** [kafka2delta](https://github.com/sdaberdaku/kafka2delta) (Kafka to Delta Lake streaming, on PyPI), [nodereaper](https://github.com/sdaberdaku/nodereaper) (removes empty and unhealthy Kubernetes nodes), [aws-glue-data-catalog-spark-client](https://github.com/sdaberdaku/aws-glue-data-catalog-spark-client) (AWS Glue Data Catalog as the Spark metastore, Spark 4 included), [wkNNMI](https://cran.r-project.org/package=wkNNMI) (R package on CRAN for k-NN imputation).
 
 Talks and Writing
 -----------------
 - *2024* &ensp; Trino Summit 2024: *Optimizing Trino on Kubernetes* ([slides](https://sdaberdaku.github.io/optimizing-trino-on-k8s/)).
 - Articles on Medium ([all articles](https://medium.com/@sebastiandaberdaku)):
+    - [Streaming hundreds of Postgres tables into Delta Lake with one Spark query per database](https://itnext.io/streaming-hundreds-of-postgres-tables-into-delta-lake-with-one-spark-query-per-database-08983ddddfd6) (2026, *ITNEXT*)
     - [AWS Glue for Spark and Delta Lake without the Hive client](https://itnext.io/aws-glue-for-spark-and-delta-lake-without-the-hive-client-61c29e4db39d) (2026, *ITNEXT*)
     - [What ten months of deleting idle nodes taught us about Karpenter](https://itnext.io/what-ten-months-of-deleting-idle-nodes-taught-us-about-karpenter-df79f445b02d) (2026, *ITNEXT*)
     - [Taming noisy neighbours in a multi-tenant Trino cluster](https://medium.com/towards-data-engineering/taming-noisy-neighbours-in-a-multi-tenant-trino-cluster-d34b98d42305) (2026, *Towards Data Engineering*)
