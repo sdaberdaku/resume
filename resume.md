@@ -66,7 +66,7 @@ Experience
 
 Open Source
 -----------
-- **Trino:** 17 merged PRs to the [official Helm charts](https://github.com/trinodb/charts/pulls?q=is%3Apr+author%3Asdaberdaku+is%3Amerged) (KEDA worker autoscaling, graceful worker shutdown, NetworkPolicy, JMX exporter, Trino Gateway) and 4 to [Trino](https://github.com/trinodb/trino/pulls?q=is%3Apr+author%3Asdaberdaku+is%3Amerged) (Delta Lake, SQL routines, dynamic filters).
+- **Trino:** contributor to the [official Helm charts](https://github.com/trinodb/charts/pulls?q=is%3Apr+author%3Asdaberdaku+is%3Amerged) (KEDA worker autoscaling, graceful worker shutdown, NetworkPolicy, JMX exporter, Trino Gateway) and to [Trino](https://github.com/trinodb/trino/pulls?q=is%3Apr+author%3Asdaberdaku+is%3Amerged) (Delta Lake and Iceberg connectors, SQL routines, dynamic filters).
 - **Apache Airflow:** AWS STS region support for the [HashiCorp Vault provider](https://github.com/apache/airflow/pull/47495); templated `conn_id` and `config_kwargs` in [`@task.pyspark`](https://github.com/apache/airflow/pull/75764); a liveness-probe grace period for Celery workers in the [Helm chart](https://github.com/apache/airflow/pull/76749).
 - **Own projects:** [kafka2delta](https://github.com/sdaberdaku/kafka2delta) (Kafka to Delta Lake streaming, on PyPI), [nodereaper](https://github.com/sdaberdaku/nodereaper) (removes empty and unhealthy Kubernetes nodes), [aws-glue-data-catalog-spark-client](https://github.com/sdaberdaku/aws-glue-data-catalog-spark-client) (AWS Glue Data Catalog as the Spark metastore, Spark 4 included), [wkNNMI](https://cran.r-project.org/package=wkNNMI) (R package on CRAN for k-NN imputation).
 
@@ -148,4 +148,4 @@ Other formats
 
 ---
 
-#### November 2026
+#### December 2026
